@@ -1,0 +1,160 @@
+/* src/css/Investimentos.css */
+
+.invest-root {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* título */
+
+.invest-header h1 {
+  font-size: 1.4rem;
+}
+
+.invest-subtitle {
+  font-size: 0.85rem;
+  color: #9ca3af;
+}
+
+/* cards de resumo */
+
+.invest-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.invest-card {
+  background: #111111;
+  border-radius: 12px;
+  border: 1px solid #232323;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.invest-card .card-label {
+  font-size: 0.78rem;
+  color: #a3a3a3;
+}
+
+.invest-card .card-value {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #e5e5e5;
+}
+
+.invest-card .card-detail {
+  font-size: 0.78rem;
+  color: #9ca3af;
+}
+
+.invest-card .card-detail.positive {
+  color: #22c55e;
+}
+
+/* parte de baixo: gráfico + resumo lateral */
+
+.invest-bottom {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 12px;
+}
+
+/* gráfico */
+
+.invest-chart-card {
+  background: #111111;
+  border-radius: 12px;
+  border: 1px solid #232323;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.invest-chart-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.chart-title {
+  font-size: 0.9rem;
+}
+
+.chart-period {
+  font-size: 0.78rem;
+  color: #9ca3af;
+}
+
+.invest-chart-wrapper {
+  margin-top: 4px;
+  height: 180px; /* gráfico menor, mesmo padrão de Receitas/Despesas */
+}
+
+/* card lateral */
+
+.invest-side-card {
+  background: #111111;
+  border-radius: 12px;
+  border: 1px solid #232323;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.side-title {
+  font-size: 0.9rem;
+}
+
+.side-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.side-list li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.8rem;
+  color: #d4d4d4;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+}
+
+.dot.blue {
+  background: #3b82f6;
+}
+.dot.green {
+  background: #22c55e;
+}
+.dot.yellow {
+  background: #eab308;
+}
+
+/* responsivo */
+
+@media (max-width: 900px) {
+  .invest-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .invest-bottom {
+    grid-template-columns: 1fr;
+  }
+
+  .invest-chart-wrapper {
+    height: 200px;
+  }
+}

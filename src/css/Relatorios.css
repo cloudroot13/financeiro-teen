@@ -1,0 +1,231 @@
+/* src/css/Relatorios.css */
+
+.relatorios-root {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* título */
+
+.relatorios-header h1 {
+  font-size: 1.4rem;
+}
+
+.relatorios-subtitle {
+  font-size: 0.85rem;
+  color: #9ca3af;
+}
+
+/* cards de resumo */
+
+.relatorios-summary {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.rel-card {
+  background: #111111;
+  border-radius: 12px;
+  border: 1px solid #232323;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.rel-label {
+  font-size: 0.78rem;
+  color: #a3a3a3;
+}
+
+.rel-value {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #e5e5e5;
+}
+
+.rel-value.positive {
+  color: #22c55e;
+}
+
+.rel-value.negative {
+  color: #ef4444;
+}
+
+.rel-detail {
+  font-size: 0.78rem;
+  color: #9ca3af;
+}
+
+/* parte principal: tipos de relatório + tabela */
+
+.relatorios-main,
+.rel-main {
+  display: grid;
+  grid-template-columns: 1.4fr 1.6fr;
+  gap: 12px;
+}
+
+.rel-panel {
+  background: #111111;
+  border-radius: 12px;
+  border: 1px solid #232323;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.rel-panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.rel-panel-header h2 {
+  font-size: 0.95rem;
+}
+
+.rel-filter {
+  font-size: 0.78rem;
+  color: #9ca3af;
+}
+
+/* tipos de relatório */
+
+.rel-types {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.rel-type-item {
+  padding: 8px 6px;
+  border-radius: 10px;
+  background: #090909;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.rel-type-text h3 {
+  font-size: 0.9rem;
+}
+
+.rel-type-text p {
+  font-size: 0.78rem;
+  color: #9ca3af;
+}
+
+.rel-type-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* botões */
+
+.btn-primary {
+  border: none;
+  border-radius: 999px;
+  padding: 7px 12px;
+  font-size: 0.78rem;
+  font-weight: 500;
+  cursor: pointer;
+  background: #3b82f6;
+  color: #f9fafb;
+}
+
+.btn-ghost {
+  border-radius: 999px;
+  border: 1px solid #404040;
+  background: transparent;
+  color: #d4d4d4;
+  padding: 6px 10px;
+  font-size: 0.78rem;
+  cursor: pointer;
+}
+
+/* tabela */
+
+.rel-table-panel {
+  gap: 8px;
+}
+
+.rel-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.rel-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.8rem;
+}
+
+.rel-table thead tr {
+  background: #090909;
+}
+
+.rel-table th,
+.rel-table td {
+  padding: 6px 8px;
+  text-align: left;
+}
+
+.rel-table th {
+  font-weight: 500;
+  color: #d4d4d4;
+}
+
+.rel-table tbody tr:nth-child(every) {
+  background: #050505;
+}
+
+.rel-table tbody tr:nth-child(odd) {
+  background: #050505;
+}
+
+.rel-table tbody tr:nth-child(even) {
+  background: #0a0a0a;
+}
+
+.val-positive {
+  color: #22c55e;
+}
+
+.val-negative {
+  color: #ef4444;
+}
+
+/* responsivo */
+
+@media (max-width: 1100px) {
+  .relatorios-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .rel-main {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .relatorios-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .rel-type-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .rel-type-actions {
+    width: 100%;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+  }
+}

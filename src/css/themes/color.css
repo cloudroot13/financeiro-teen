@@ -1,0 +1,33 @@
+/* src/css/themes/color.css */
+
+:root {
+  /* Fundo geral */
+  --color-bg: #020202;
+  --color-bg-elevated: #050505;
+  --color-bg-soft: #111111;
+
+  /* Cores de superfície */
+  --color-surface: #050505;
+  --color-surface-alt: #111111;
+  --color-border: #2d2d2d;
+
+  /* Texto */
+  --color-text: #f5f5f5;
+  --color-text-muted: #9b9b9b;
+
+  /* Acento (azul discreto) */
+  --color-accent: #3b82f6;
+  --color-accent-soft: rgba(59, 130, 246, 0.15);
+  --color-accent-border: rgba(59, 130, 246, 0.7);
+
+  /* Estados */
+  --color-danger: #ef4444;
+  --color-success: #22c55e;
+
+  /* Sombras e radius */
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 22px;
+
+  --shadow-soft: 0 16px 36px rgba(0, 0, 0, 0.7);
+}

@@ -1,0 +1,164 @@
+/* src/css/Receitas.css */
+
+.receitas-root {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* título */
+
+.receitas-header h1 {
+  font-size: 1.4rem;
+}
+
+.receitas-subtitle {
+  font-size: 0.85rem;
+  color: #9ca3af;
+}
+
+/* cards de resumo */
+
+.receitas-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.receitas-card {
+  background: #111111;
+  border-radius: 12px;
+  border: 1px solid #232323;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.receitas-card .card-label {
+  font-size: 0.78rem;
+  color: #a3a3a3;
+}
+
+.receitas-card .card-value {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #e5e5e5;
+}
+
+.receitas-card .card-value.positive {
+  color: #22c55e;
+}
+
+.receitas-card .card-detail {
+  font-size: 0.78rem;
+  color: #9ca3af;
+}
+
+.receitas-card .card-detail.positive {
+  color: #22c55e;
+}
+
+/* parte de baixo: gráfico + fontes */
+
+.receitas-bottom {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 12px;
+}
+
+/* gráfico */
+
+.receitas-chart-card {
+  background: #111111;
+  border-radius: 12px;
+  border: 1px solid #232323;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.receitas-chart-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.chart-title {
+  font-size: 0.9rem;
+}
+
+.chart-period {
+  font-size: 0.78rem;
+  color: #9ca3af;
+}
+
+.receitas-chart-wrapper {
+  margin-top: 4px;
+  height: 180px; /* 🔹 gráfico menor, mais visível */
+}
+
+/* card lateral */
+
+.receitas-side-card {
+  background: #111111;
+  border-radius: 12px;
+  border: 1px solid #232323;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.side-title {
+  font-size: 0.9rem;
+}
+
+.side-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.side-list li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.8rem;
+  color: #d4d4d4;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+}
+
+.dot.green {
+  background: #22c55e;
+}
+.dot.blue {
+  background: #3b82f6;
+}
+.dot.yellow {
+  background: #eab308;
+}
+
+/* responsivo */
+
+@media (max-width: 900px) {
+  .receitas-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .receitas-bottom {
+    grid-template-columns: 1fr;
+  }
+
+  .receitas-chart-wrapper {
+    height: 200px;
+  }
+}

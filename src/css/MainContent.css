@@ -1,0 +1,246 @@
+/* src/css/MainContent.css */
+
+.content-root {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  height: 100%;
+  min-height: 0;
+}
+
+/* TOPO – cards de resumo gerais */
+
+.content-summary {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.summary-card {
+  background: #111111;
+  border-radius: 12px;
+  border: 1px solid #232323;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.summary-label {
+  font-size: 0.78rem;
+  color: #a3a3a3;
+}
+
+.summary-value {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #e5e5e5;
+}
+
+.summary-value.positive {
+  color: #22c55e;
+}
+
+.summary-value.negative {
+  color: #ef4444;
+}
+
+.summary-detail {
+  font-size: 0.78rem;
+  color: #9ca3af;
+}
+
+/* MEIO – onde entram Receitas / Despesas / etc */
+
+.content-main {
+  flex: 1;
+  min-height: 0;
+  background: #080808;
+  border-radius: 14px;
+  border: 1px solid #232323;
+  padding: 14px;
+  overflow: auto;
+  display: block;
+}
+
+/* BAIXO – últimas movimentações + metas rápidas */
+
+.content-bottom {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 12px;
+}
+
+.bottom-panel {
+  background: #111111;
+  border-radius: 14px;
+  border: 1px solid #232323;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.goals-panel {
+  gap: 10px;
+}
+
+.bottom-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.bottom-header h2 {
+  font-size: 0.95rem;
+}
+
+.bottom-filter {
+  font-size: 0.78rem;
+  color: #9ca3af;
+}
+
+/* lista de movimentações */
+
+.movements-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+}
+
+.movement-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 6px;
+  border-radius: 10px;
+  background: #090909;
+}
+
+.movement-main {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.movement-title {
+  font-size: 0.9rem;
+}
+
+.movement-tag {
+  font-size: 0.75rem;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid #272727;
+  width: fit-content;
+}
+
+.movement-tag.income {
+  border-color: rgba(34, 197, 94, 0.6);
+  color: #bbf7d0;
+}
+.movement-tag.expense {
+  border-color: rgba(239, 68, 68, 0.6);
+  color: #fecaca;
+}
+.movement-tag.invest {
+  border-color: rgba(59, 130, 246, 0.7);
+  color: #bfdbfe;
+}
+
+.movement-side {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 3px;
+}
+
+.movement-amount {
+  font-size: 0.9rem;
+}
+
+.movement-amount.positive {
+  color: #22c55e;
+}
+
+.movement-amount.negative {
+  color: #ef4444;
+}
+
+.movement-date {
+  font-size: 0.75rem;
+  color: #9ca3af;
+}
+
+/* metas rápidas */
+
+.goal-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.goal-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.8rem;
+}
+
+.goal-title {
+  color: #e5e5e5;
+}
+
+.goal-percent {
+  font-size: 0.8rem;
+  color: #e5e5e5;
+}
+
+.goal-bar {
+  width: 100%;
+  height: 6px;
+  border-radius: 999px;
+  background: #090909;
+  overflow: hidden;
+}
+
+.goal-bar-fill {
+  height: 100%;
+  border-radius: inherit;
+  background: #22c55e;
+}
+
+.goal-bar-fill.negative {
+  background: #f97316;
+}
+
+.goal-detail {
+  font-size: 0.75rem;
+  color: #9ca3af;
+}
+
+/* RESPONSIVO */
+
+@media (max-width: 1024px) {
+  .content-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .content-bottom {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .content-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .content-main {
+    padding: 10px;
+  }
+}

@@ -1,0 +1,233 @@
+/* src/css/Login.css */
+
+.login-container {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: #050505; /* igual ao fundo do app */
+}
+
+.login-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 24px 22px 20px;
+  border-radius: 18px;
+  background: #0b0b0b;
+  border: 1px solid #232323;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.9);
+}
+
+/* header */
+
+.login-header {
+  margin-bottom: 16px;
+}
+
+.login-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.login-logo {
+  width: 36px;
+  height: 36px;
+  border-radius: 12px;
+  background: #111827;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #e5e7eb;
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.login-header h1 {
+  font-size: 1.3rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.login-badge {
+  display: block;
+  margin-top: 2px;
+  font-size: 0.75rem;
+  color: #9ca3af;
+}
+
+.login-subtitle {
+  font-size: 0.88rem;
+  color: #a3a3a3;
+}
+
+/* form */
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.form-group label {
+  font-size: 0.8rem;
+  color: #d4d4d4;
+}
+
+.input-wrapper {
+  position: relative;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 9px 12px;
+  border-radius: 999px;
+  border: 1px solid #262626;
+  background: #111111;
+  color: #f5f5f5;
+  font-size: 0.9rem;
+  outline: none;
+  transition: border-color 0.18s ease, background 0.18s ease, box-shadow 0.18s ease;
+}
+
+.login-form input::placeholder {
+  color: #737373;
+}
+
+.login-form input:focus {
+  border-color: #3b82f6;
+  background: #050505;
+  box-shadow: 0 0 0 1px rgba(59, 130, 246, 0.7);
+}
+
+/* botão principal */
+
+.login-btn {
+  margin-top: 8px;
+  width: 100%;
+  border: none;
+  border-radius: 999px;
+  padding: 10px 14px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  cursor: pointer;
+  background: #3b82f6;
+  color: #f9fafb;
+  box-shadow: 0 14px 30px rgba(15, 23, 42, 0.9);
+  transition: transform 0.12s ease, box-shadow 0.12s ease, filter 0.12s ease;
+}
+
+.login-btn:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.05);
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 1);
+}
+
+.login-btn:active {
+  transform: translateY(0);
+  box-shadow: 0 10px 26px rgba(15, 23, 42, 0.95);
+}
+
+/* footer */
+
+.login-footer {
+  margin-top: 14px;
+  padding-top: 10px;
+  border-top: 1px solid #232323;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.8rem;
+  color: #a3a3a3;
+}
+
+.login-footer a {
+  color: #3b82f6;
+}
+
+.login-footer a:hover {
+  text-decoration: underline;
+}
+
+/* botão convidado */
+
+.ghost-btn {
+  margin-top: 4px;
+  width: 100%;
+  border-radius: 999px;
+  border: 1px dashed #404040;
+  background: transparent;
+  color: #d4d4d4;
+  font-size: 0.8rem;
+  padding: 7px 10px;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease, color 0.15s ease;
+}
+
+.ghost-btn:hover {
+  border-color: #3b82f6;
+  background: #101010;
+  color: #e5e7eb;
+}
+
+/* mobile */
+
+@media (max-width: 600px) {
+  .login-container {
+    padding: 16px;
+  }
+
+  .login-card {
+    padding: 20px 16px 18px;
+    border-radius: 14px;
+  }
+}
+
+/* Adicione estas regras no seu Login.css existente */
+
+.back-to-landing-btn {
+  background: none;
+  border: none;
+  color: #a0a0a0;
+  cursor: pointer;
+  font-size: 0.875rem;
+  padding: 0.5rem 0;
+  margin-bottom: 1rem;
+  transition: color 0.3s;
+  align-self: flex-start;
+}
+
+.back-to-landing-btn:hover {
+  color: #f5f5f5;
+}
+
+.login-card {
+  /* Adicione se ainda não tiver */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Se quiser posicionar o botão no canto superior esquerdo */
+.login-container {
+  position: relative;
+}
+
+.back-to-landing-btn {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  z-index: 10;
+}
